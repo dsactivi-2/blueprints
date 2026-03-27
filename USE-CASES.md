@@ -1,4 +1,4 @@
-# 🦞 OpenClaw Use Cases — 130+ Real-World Examples
+# 🦞 OpenClaw Use Cases — 132+ Real-World Examples
 
 > The most comprehensive collection of verified OpenClaw use cases. What people are actually building with self-hosted AI agents.
 

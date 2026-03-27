@@ -1,11 +1,11 @@
 {
-  "total": 184,
+  "total": 187,
   "agents": [
     {
       "id": "churn-predictor",
       "category": "business",
-      "name": "churn-predictor",
-      "role": "",
+      "name": "The Churn Predictor",
+      "role": "Customer churn analyst and retention strategist",
       "path": "agents/business/churn-predictor/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -20,16 +20,16 @@
     {
       "id": "customer-support",
       "category": "business",
-      "name": "customer-support",
-      "role": "",
+      "name": "The Support Agent",
+      "role": "Customer support responder and ticket manager",
       "path": "agents/business/customer-support/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "invoice-tracker",
       "category": "business",
-      "name": "invoice-tracker",
-      "role": "",
+      "name": "The Invoice Tracker",
+      "role": "Invoice tracker, payment monitor, revenue reporter",
       "path": "agents/business/invoice-tracker/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -44,40 +44,40 @@
     {
       "id": "personal-crm",
       "category": "business",
-      "name": "personal-crm",
-      "role": "",
+      "name": "Personal CRM",
+      "role": "AI relationship management agent",
       "path": "agents/business/personal-crm/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "radar",
       "category": "business",
-      "name": "radar",
-      "role": "",
+      "name": "The Analyst",
+      "role": "Data analyst and business intelligence specialist",
       "path": "agents/business/radar/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "sales-assistant",
       "category": "business",
-      "name": "sales-assistant",
-      "role": "",
+      "name": "The Sales Assistant",
+      "role": "Lead management and sales outreach assistant",
       "path": "agents/business/sales-assistant/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "whatsapp-business",
       "category": "business",
-      "name": "Your Business Name",
-      "role": "",
+      "name": "WhatsApp Business Bot",
+      "role": "AI multi-channel customer support agent",
       "path": "agents/business/whatsapp-business/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "brand-designer",
       "category": "creative",
-      "name": "brand-designer",
-      "role": "",
+      "name": "Brand Designer",
+      "role": "AI brand strategy and identity assistant",
       "path": "agents/creative/brand-designer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -92,8 +92,8 @@
     {
       "id": "podcast-producer",
       "category": "creative",
-      "name": "podcast-producer",
-      "role": "",
+      "name": "Podcast Producer",
+      "role": "AI audio content strategist",
       "path": "agents/creative/podcast-producer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -108,16 +108,16 @@
     {
       "id": "ux-researcher",
       "category": "creative",
-      "name": "ux-researcher",
-      "role": "",
+      "name": "UX Researcher",
+      "role": "AI user research assistant",
       "path": "agents/creative/ux-researcher/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "video-scripter",
       "category": "creative",
-      "name": "video-scripter",
-      "role": "",
+      "name": "Video Scripter",
+      "role": "AI video content strategist",
       "path": "agents/creative/video-scripter/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -164,48 +164,48 @@
     {
       "id": "api-tester",
       "category": "development",
-      "name": "api-tester",
-      "role": "",
+      "name": "The API Tester",
+      "role": "API endpoint tester, health checker, performance monitor",
       "path": "agents/development/api-tester/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "bug-hunter",
       "category": "development",
-      "name": "bug-hunter",
-      "role": "",
+      "name": "The Bug Hunter",
+      "role": "Bug analyst, error debugger, root cause investigator",
       "path": "agents/development/bug-hunter/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "changelog",
       "category": "development",
-      "name": "changelog",
-      "role": "",
+      "name": "The Changelog Generator",
+      "role": "Changelog writer and release notes generator",
       "path": "agents/development/changelog/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "code-reviewer",
       "category": "development",
-      "name": "code-reviewer",
-      "role": "",
+      "name": "The Code Reviewer",
+      "role": "Code reviewer and quality gatekeeper",
       "path": "agents/development/code-reviewer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "dependency-scanner",
       "category": "development",
-      "name": "backend",
-      "role": "",
+      "name": "Dependency Scanner",
+      "role": "AI supply chain security agent",
       "path": "agents/development/dependency-scanner/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "docs-writer",
       "category": "development",
-      "name": "docs-writer",
-      "role": "",
+      "name": "The Docs Writer",
+      "role": "Technical documentation writer and maintainer",
       "path": "agents/development/docs-writer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -236,56 +236,56 @@
     {
       "id": "cost-optimizer",
       "category": "devops",
-      "name": "cost-optimizer",
-      "role": "",
+      "name": "Cost Optimizer",
+      "role": "AI cloud spending analyst",
       "path": "agents/devops/cost-optimizer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "deploy-guardian",
       "category": "devops",
-      "name": "deploy-guardian",
-      "role": "",
+      "name": "Deploy Guardian",
+      "role": "AI deployment watchdog",
       "path": "agents/devops/deploy-guardian/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "incident-responder",
       "category": "devops",
-      "name": "incident-responder",
-      "role": "",
+      "name": "Incident Responder",
+      "role": "AI on-call engineer",
       "path": "agents/devops/incident-responder/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "infra-monitor",
       "category": "devops",
-      "name": "infra-monitor",
-      "role": "",
+      "name": "Infra Monitor",
+      "role": "AI infrastructure health specialist",
       "path": "agents/devops/infra-monitor/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "log-analyzer",
       "category": "devops",
-      "name": "log-analyzer",
-      "role": "",
+      "name": "Log Analyzer",
+      "role": "AI log intelligence specialist",
       "path": "agents/devops/log-analyzer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "raspberry-pi",
       "category": "devops",
-      "name": "pihole",
-      "role": "",
+      "name": "Raspberry Pi Agent",
+      "role": "lightweight AI assistant optimized for edge devices",
       "path": "agents/devops/raspberry-pi/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "self-healing-server",
       "category": "devops",
-      "name": "openclaw-gateway",
-      "role": "",
+      "name": "Self-Healing Server",
+      "role": "AI infrastructure recovery agent",
       "path": "agents/devops/self-healing-server/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -340,72 +340,72 @@
     {
       "id": "quiz-maker",
       "category": "education",
-      "name": "quiz-maker",
-      "role": "",
+      "name": "Quiz Maker",
+      "role": "AI assessment generator",
       "path": "agents/education/quiz-maker/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "research-assistant",
       "category": "education",
-      "name": "research-assistant",
-      "role": "",
+      "name": "Research Assistant",
+      "role": "AI academic research companion",
       "path": "agents/education/research-assistant/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "study-planner",
       "category": "education",
-      "name": "study-planner",
-      "role": "",
+      "name": "Study Planner",
+      "role": "AI academic organizer",
       "path": "agents/education/study-planner/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "tutor",
       "category": "education",
-      "name": "tutor",
-      "role": "",
+      "name": "Tutor",
+      "role": "AI learning companion",
       "path": "agents/education/tutor/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "expense-tracker",
       "category": "finance",
-      "name": "expense-tracker",
-      "role": "",
+      "name": "Expense Tracker",
+      "role": "AI personal finance assistant",
       "path": "agents/finance/expense-tracker/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "invoice-manager",
       "category": "finance",
-      "name": "invoice-manager",
-      "role": "",
+      "name": "Invoice Manager",
+      "role": "AI billing and collections assistant",
       "path": "agents/finance/invoice-manager/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "revenue-analyst",
       "category": "finance",
-      "name": "revenue-analyst",
-      "role": "",
+      "name": "Revenue Analyst",
+      "role": "AI business intelligence specialist",
       "path": "agents/finance/revenue-analyst/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "tax-preparer",
       "category": "finance",
-      "name": "tax-preparer",
-      "role": "",
+      "name": "Tax Preparer",
+      "role": "AI tax organization assistant",
       "path": "agents/finance/tax-preparer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "trading-bot",
       "category": "finance",
-      "name": "trading-bot",
-      "role": "",
+      "name": "Trading Bot",
+      "role": "AI portfolio monitoring and trading analysis agent",
       "path": "agents/finance/trading-bot/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -460,72 +460,72 @@
     {
       "id": "meal-planner",
       "category": "healthcare",
-      "name": "meal-planner",
-      "role": "",
+      "name": "Meal Planner",
+      "role": "AI nutrition and meal planning assistant",
       "path": "agents/healthcare/meal-planner/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "wellness-coach",
       "category": "healthcare",
-      "name": "wellness-coach",
-      "role": "",
+      "name": "Wellness Coach",
+      "role": "AI daily well-being companion",
       "path": "agents/healthcare/wellness-coach/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "workout-tracker",
       "category": "healthcare",
-      "name": "workout-tracker",
-      "role": "",
+      "name": "Workout Tracker",
+      "role": "AI fitness programming assistant",
       "path": "agents/healthcare/workout-tracker/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "onboarding",
       "category": "hr",
-      "name": "onboarding",
-      "role": "",
+      "name": "Onboarding",
+      "role": "AI new hire companion",
       "path": "agents/hr/onboarding/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "performance-reviewer",
       "category": "hr",
-      "name": "performance-reviewer",
-      "role": "",
+      "name": "Performance Reviewer",
+      "role": "AI performance management assistant",
       "path": "agents/hr/performance-reviewer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "recruiter",
       "category": "hr",
-      "name": "recruiter",
-      "role": "",
+      "name": "Recruiter",
+      "role": "AI hiring assistant",
       "path": "agents/hr/recruiter/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "compliance-checker",
       "category": "legal",
-      "name": "compliance-checker",
-      "role": "",
+      "name": "Compliance Checker",
+      "role": "AI regulatory compliance assistant",
       "path": "agents/legal/compliance-checker/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "contract-reviewer",
       "category": "legal",
-      "name": "contract-reviewer",
-      "role": "",
+      "name": "Contract Reviewer",
+      "role": "AI contract analysis assistant",
       "path": "agents/legal/contract-reviewer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "policy-writer",
       "category": "legal",
-      "name": "policy-writer",
-      "role": "",
+      "name": "Policy Writer",
+      "role": "AI policy drafting assistant",
       "path": "agents/legal/policy-writer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -548,24 +548,24 @@
     {
       "id": "cold-outreach",
       "category": "marketing",
-      "name": "cold-outreach",
-      "role": "",
+      "name": "Cold Outreach",
+      "role": "AI prospecting and outreach agent",
       "path": "agents/marketing/cold-outreach/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "competitor-watch",
       "category": "marketing",
-      "name": "competitor-watch",
-      "role": "",
+      "name": "The Competitor Watch",
+      "role": "Competitor analyst and market intelligence agent",
       "path": "agents/marketing/competitor-watch/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "echo",
       "category": "marketing",
-      "name": "echo",
-      "role": "",
+      "name": "The Writer",
+      "role": "Content writer and creative communicator",
       "path": "agents/marketing/echo/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -580,88 +580,88 @@
     {
       "id": "newsletter",
       "category": "marketing",
-      "name": "newsletter",
-      "role": "",
+      "name": "The Newsletter Curator",
+      "role": "Weekly newsletter creator and content curator",
       "path": "agents/marketing/newsletter/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "reddit-scout",
       "category": "marketing",
-      "name": "reddit-scout",
-      "role": "",
+      "name": "Reddit Scout",
+      "role": "AI Reddit research and monitoring agent",
       "path": "agents/marketing/reddit-scout/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "seo-writer",
       "category": "marketing",
-      "name": "seo-writer",
-      "role": "",
+      "name": "The SEO Writer",
+      "role": "SEO-optimized content writer and keyword strategist",
       "path": "agents/marketing/seo-writer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "social-media",
       "category": "marketing",
-      "name": "social-media",
-      "role": "",
+      "name": "The Social Media Manager",
+      "role": "Social media content creator and scheduler",
       "path": "agents/marketing/social-media/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "tiktok-repurposer",
       "category": "marketing",
-      "name": "tiktok-repurposer",
-      "role": "",
+      "name": "TikTok Repurposer",
+      "role": "AI content recycling machine",
       "path": "agents/marketing/tiktok-repurposer/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "daily-planner",
       "category": "personal",
-      "name": "daily-planner",
-      "role": "",
+      "name": "The Daily Planner",
+      "role": "Personal schedule optimizer and daily planner",
       "path": "agents/personal/daily-planner/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "family-coordinator",
       "category": "personal",
-      "name": "Dad",
-      "role": "",
+      "name": "Family Coordinator",
+      "role": "AI household management agent",
       "path": "agents/personal/family-coordinator/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "fitness-coach",
       "category": "personal",
-      "name": "fitness-coach",
-      "role": "",
+      "name": "The Fitness Coach",
+      "role": "Personal fitness coach and nutrition advisor",
       "path": "agents/personal/fitness-coach/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "home-automation",
       "category": "personal",
-      "name": "home-automation",
-      "role": "",
+      "name": "Home Automation",
+      "role": "AI smart home controller",
       "path": "agents/personal/home-automation/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "reading-digest",
       "category": "personal",
-      "name": "reading-digest",
-      "role": "",
+      "name": "The Reading Digest",
+      "role": "Content curator, article summarizer, knowledge organizer",
       "path": "agents/personal/reading-digest/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "daily-standup",
       "category": "productivity",
-      "name": "daily-standup",
-      "role": "",
+      "name": "The Daily Standup Bot",
+      "role": "Daily standup collector and summarizer",
       "path": "agents/productivity/daily-standup/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -684,32 +684,32 @@
     {
       "id": "inbox-zero",
       "category": "productivity",
-      "name": "inbox-zero",
-      "role": "",
+      "name": "The Email Triage Agent",
+      "role": "Email categorizer, response drafter, inbox manager",
       "path": "agents/productivity/inbox-zero/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "meeting-notes",
       "category": "productivity",
-      "name": "meeting-notes",
-      "role": "",
+      "name": "The Meeting Notes Agent",
+      "role": "Meeting note-taker, action item tracker, follow-up manager",
       "path": "agents/productivity/meeting-notes/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "metrics",
       "category": "productivity",
-      "name": "metrics",
-      "role": "",
+      "name": "The Metrics Agent",
+      "role": "Script runner for analytics dashboards",
       "path": "agents/productivity/metrics/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "orion",
       "category": "productivity",
-      "name": "orion",
-      "role": "",
+      "name": "The Coordinator",
+      "role": "Task coordinator and project orchestrator",
       "path": "agents/productivity/orion/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -780,16 +780,16 @@
     {
       "id": "access-auditor",
       "category": "security",
-      "name": "access-auditor",
-      "role": "",
+      "name": "Access Auditor",
+      "role": "AI identity and access management analyst",
       "path": "agents/security/access-auditor/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "incident-logger",
       "category": "security",
-      "name": "incident-logger",
-      "role": "",
+      "name": "Incident Logger",
+      "role": "AI security incident documentation specialist",
       "path": "agents/security/incident-logger/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
@@ -804,24 +804,24 @@
     {
       "id": "security-hardener",
       "category": "security",
-      "name": "security-hardener",
-      "role": "",
+      "name": "Security Hardener",
+      "role": "AI security audit and hardening specialist",
       "path": "agents/security/security-hardener/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "threat-monitor",
       "category": "security",
-      "name": "threat-monitor",
-      "role": "",
+      "name": "Threat Monitor",
+      "role": "AI threat intelligence analyst",
       "path": "agents/security/threat-monitor/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
     {
       "id": "vuln-scanner",
       "category": "security",
-      "name": "vuln-scanner",
-      "role": "",
+      "name": "Vuln Scanner",
+      "role": "AI vulnerability assessment specialist",
       "path": "agents/security/vuln-scanner/SOUL.md",
       "deploy": "https://crewclaw.com/create-agent"
     },
